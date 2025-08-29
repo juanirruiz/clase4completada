@@ -1,0 +1,115 @@
+/* body{
+    background-color: yellow;
+}
+
+a{
+    color: white;
+}
+
+p{
+    font-size: 30px;
+    color: red;
+}
+
+header{
+    background-color: red;
+    height: 200px;
+    width: 100%;
+}
+Ejemplos*/
+
+ body{
+    background-color: red;
+ }
+
+ /* header{
+    background-color: yellow;   
+ } */
+
+ p{
+    color: black;
+ }
+
+ /* footer{
+    background-color: yellow;
+ } */
+
+
+h1 {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+}
+
+nav{
+    background-color: yellow;
+    text-align: center;
+    padding: 10px;
+}
+
+nav ul{
+    display: flex;
+}
+
+nav ul li{
+    width: 200px;
+    height: 30px;
+    background-color: red;
+    margin: 10px;
+}
+
+
+footer{
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+}
+
+div{
+    background-color: yellow;
+}
+
+.parrafodescripcion{
+    color: yellow;
+    background-color: black;
+    border: 3px solid;
+    margin: 20px;
+    padding: 10px;
+}
+
+.personajesdiv{
+    background-color: yellow;
+    margin: 20px;
+    padding: 10px;
+    color: blue;
+    display: flex;
+    align-items: center;
+}
+
+
+/* #titulounico{
+    font-size: larger;
+} 
+Ejemplo de id*/
+
+#barranav ul li a:hover{ /*estilo pseudo clase cuando se posiciona encima cambia el color*/
+    color:yellow;
+}
+
+
+#barranav ul li{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 300px;
+  height: 62px;
+  border-radius: 20px 20px 20px 20px;
+  background-color: red;
+  margin: auto;
+  font-size: 24px;
+  font-family: sans-serif;
+  justify-content: center;
+
+}
+
+.flex-conteiner{
+    justify-content: center;
+}
